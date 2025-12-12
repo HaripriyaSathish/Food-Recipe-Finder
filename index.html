@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Recipe Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🍽️ Food Recipe Finder</h1>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search recipes...">
+      <button id="searchBtn">Search</button>
+    </div>
+  </header>
+
+  <div class="recipes" id="recipeList"></div>
+
+  <!-- Recipe Popup -->
+  <div id="popup" class="popup hidden">
+    <div class="popup-content">
+      <span id="closePopup">&times;</span>
+      <h2 id="mealTitle"></h2>
+      <img id="mealImg" />
+      <h3>Ingredients</h3>
+      <ul id="mealIngredients"></ul>
+      <h3>Instructions</h3>
+      <p id="mealInstructions"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
